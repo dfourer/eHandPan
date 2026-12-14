@@ -11,7 +11,7 @@
 
 //------------------------------------------------------------------------------------------------------------------------
 // Includes
-#include "arduino.h"
+#include "Arduino.h"
 #include "driver/i2s.h"                       // Library of I2S routines, comes with ESP32 standard install
 #include "tools.h"
 

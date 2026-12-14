@@ -11,7 +11,7 @@
 #include "tools.h"
 #include "ShiftRegister74HC595.h"
 #include "CD74HC4067.h"
-#include <adafruit_neopixel.h>
+#include <Adafruit_NeoPixel.h>
 
 #include "device.h"
 #include "config.h"

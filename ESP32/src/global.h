@@ -10,7 +10,7 @@
 
 #pragma once
 
-#include "arduino.h"
+#include "Arduino.h"
 #include "sound.h"
 
 /// @brief 

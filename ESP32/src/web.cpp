@@ -9,14 +9,14 @@
 ///
 //=======================================================================================================================
 
-#include "netman.h"
+#include "NetMan.h"
 // #include "SPIFFS.h"
 #include "img/imgstart.h"
 #include "img/imgstop.h"
 #include "img/imgplus.h"
 #include "img/imgminus.h"
 #include "img/imgreset.h"
-#include "img/imgmetronome.h"
+#include "img/IMGmetronome.h"
 #include "img/favicon.h"
 
 #include <ElegantOTA.h>
