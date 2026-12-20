@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use DIY e-HandPan in your work, please cite the HardwareX article below."
+title: "DIY e-HandPan"
+type: software
+authors:
+  - family-names: Collin
+    given-names: Benoît
+  - family-names: Fourer
+    given-names: Dominique
+    orcid: "https://orcid.org/0000-0002-7880-6261"
+  - family-names: Genotelle
+    given-names: Eric
+repository-code: "https://github.com/dfourer/eHandPan"
+repository-artifact: "https://doi.org/10.5281/zenodo.21903068"
+preferred-citation:
+  type: article
+  title: "DIY e-HandPan: A new Low-Cost Handpan Interface based on Arduino and ESP32 Microcontrollers"
+  authors:
+    - family-names: Collin
+      given-names: Benoît
+    - family-names: Fourer
+      given-names: Dominique
+      orcid: "https://orcid.org/0000-0002-7880-6261"
+    - family-names: Genotelle
+      given-names: Eric
+  journal: HardwareX
+  volume: 29
+  start: "e00871"
+  year: 2027
+  month: 3
+  issn: "2468-0672"
+  doi: "10.1016/j.ohx.2026.e00871"
+  url: "https://doi.org/10.1016/j.ohx.2026.e00871"
